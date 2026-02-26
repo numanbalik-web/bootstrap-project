@@ -14,7 +14,7 @@ Målet var att skapa en responsiv, välstrukturerad och visuellt balanserad webb
 
 ## 🎥 Demo
 
-![Demo Video](screen/demo-video.gif)
+![Demo Video](screen/demovideo.gif)
 
 En kort genomgång av projektets funktionalitet och layout.
 
